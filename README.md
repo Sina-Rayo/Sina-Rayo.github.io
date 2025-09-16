@@ -1,4 +1,4 @@
-# Hi, I’m Sina
+# Hi there, I’m Sina
 **Backend Developer | API Specialist | Data Scientist | Lifelong Learner**
 
 Welcome to my GitHub profile! I love building scalable backend systems, exploring new technologies, and sharing knowledge with the community.  
@@ -36,7 +36,8 @@ Welcome to my GitHub profile! I love building scalable backend systems, explorin
 **Description:** automated grading of long-form, step-by-step exam answers.
 
 ### [Sunday](https://github.com/Sina-Rayo/Sunday)
-**Description:** smart, offline voice assistant built with Python, featuring text-to-speech, command execution, and speech recognition.
+**Description:** smart, offline voice assistant
+
 ---
 
 ## Let's Connect
