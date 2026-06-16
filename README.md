@@ -24,21 +24,5 @@ Welcome to my GitHub profile! I love building scalable backend systems, explorin
 
 ---
 
-## Projects
-
-### [Papion](https://github.com/Sina-Rayo/Papion)
-**Description:** A Django REST Framework-powered API that allows users to sign up, upload recipes, like recipes, and comment on them. 
-
-### [RayoShop](https://github.com/Sina-Rayo/RayoShop)
-**Description:** e-commerce website that provides a full shopping experience, including item management, user authentication, and a customer cart system. 
-
-### [OlyUp](https://github.com/Sina-Rayo/OlyUp)
-**Description:** automated grading of long-form, step-by-step exam answers.
-
-### [Sunday](https://github.com/Sina-Rayo/Sunday)
-**Description:** smart, offline voice assistant
-
----
-
 ## Let's Connect
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sina-rahmani-0a4b57205/)  
