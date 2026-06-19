@@ -1,28 +1,41 @@
-# Hi there, I’m Sina
-**Backend Developer | API Specialist | Data Scientist | Lifelong Learner**
+# Sina Rayo
 
-Welcome to my GitHub profile! I love building scalable backend systems, exploring new technologies, and sharing knowledge with the community.  
+Full Stack Developer with a strong foundation in Computer Science, specializing in building and deploying scalable web applications. I focus on developing efficient RESTful APIs, optimizing databases, writing clean code, and creating highly interactive user interfaces. 
 
----
+## About Me
 
-##  Skills & Technologies
+- Currently leading the end-to-end development of educational platforms.
+- Experienced in the full software development lifecycle, from requirements analysis to containerized deployment using Docker and CI/CD pipelines.
+- BSc in Computer Science at University of Isfahan (Expected 2027).
+- Passionate about high-performance and user-centric products.
 
-### Programming Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+## Technical Skills
 
-### Frameworks & Libraries
-![Django](https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white)
-![Django REST Framework](https://img.shields.io/badge/Django%20REST-092E20?style=for-the-badge&logo=django&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+- Backend: Python, Django, Django REST Framework (DRF), PostgreSQL, RESTful APIs
+- Frontend: JavaScript, React.js, Next.js, GSAP, Tailwind CSS
+- Infrastructure & Tools: Git, Docker, CI/CD, Cloud Deployment (Liara)
 
-### Tools & Platforms
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazon-aws&logoColor=white)
+## Professional Experience
 
----
+### Lead Full Stack Developer | Olympus Startup (Apr 2024 - Present)
+- Led the end-to-end development and deployment of three educational software platforms, serving 1,500+ active users.
+- Designed structured and scalable APIs using Django REST Framework.
+- Reduced database response time by 40% through model refactoring and PostgreSQL query optimization.
+- Built interactive and high-performance UIs using Next.js, React, and GSAP.
+- Dockerized applications and implemented CI/CD pipelines for stable cloud deployments.
+
+### Backend Developer | Freelance (2021 - 2024)
+- Designed and delivered 12+ web systems, including corporate portals and e-commerce platforms using the Python and Django ecosystem.
+- Designed database schemas tailored to complex business logic.
+- Implemented secure authentication and authorization systems using JWT and Sessions.
+
+## Key Projects
+
+- Olympus Educational Platform: Comprehensive registration, smart routing, and examination platform for Olympiad students featuring complex frontend animations. (Django, DRF, Next.js, GSAP, Tailwind CSS, PostgreSQL, Docker)
+- Olyup Content Management System: Dedicated admin panel for instructors to organize and securely distribute exam questions. (Django REST API, JWT, React, Tailwind CSS)
+- Desko Interactive Landing Page: High-performance promotional website for an online learning platform. (Next.js, GSAP, Tailwind CSS)
 
 ## Let's Connect
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sina-rahmani-0a4b57205/)  
+
+- LinkedIn: [in/sina-rahmani](https://linkedin.com/in/sina-rahmani-0a4b57205/)
+- Email: [sinarayo8414@gmail.com](mailto:sinarayo8414@gmail.com)
